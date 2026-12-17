@@ -58,6 +58,18 @@ const tagLabels: Record<string, Record<BlogLocale, string>> = {
     pt: "Sistemas distribuídos",
     en: "Distributed systems",
   },
+  "artificial-intelligence": {
+    pt: "Inteligência artificial",
+    en: "Artificial intelligence",
+  },
+  "language-models": {
+    pt: "Modelos de linguagem",
+    en: "Language models",
+  },
+  "machine-learning": {
+    pt: "Aprendizado de máquina",
+    en: "Machine learning",
+  },
 };
 
 export function getTagLabel(tag: string, locale: BlogLocale): string {
@@ -67,6 +79,11 @@ export function getTagLabel(tag: string, locale: BlogLocale): string {
 export function getCategoryLabel(category: string, locale: BlogLocale): string {
   if (category === "architecture") {
     return locale === "pt" ? "Arquitetura" : "Architecture";
+  }
+  if (category === "ai") {
+    return locale === "pt"
+      ? "Inteligência artificial"
+      : "Artificial intelligence";
   }
   return category;
 }

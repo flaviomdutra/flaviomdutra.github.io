@@ -4,7 +4,7 @@ import { getBlogPosts } from "../data/blog";
 export async function GET(context) {
   return rss({
     title: "Flávio Dutra — Blog",
-    description: "Notes on software architecture and engineering.",
+    description: "Notas sobre inteligência artificial, software e engenharia.",
     site: context.site,
     items: getBlogPosts("pt").map((post) => ({
       title: post.title,
